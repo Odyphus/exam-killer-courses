@@ -1,0 +1,30 @@
+name: 推荐一节课
+description: 告诉同学哪一段能解决哪一个问题
+title: "[推荐] "
+body:
+  - type: markdown
+    attributes:
+      value: 只需填三项。内容会公开，请不要放收藏夹、群聊截图、联系方式或网盘资料。
+  - type: input
+    id: topic
+    attributes:
+      label: 哪门课，卡在哪一步？
+      placeholder: 例如「运筹学，单纯形法选主元时总把负数那一行算进去」
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: 课程原链接，建议看哪一段？
+      description: 贴 B 站公开视频的 BV 链接。分集可保留 ?p=，也可写明时间点。请去掉追踪参数。
+      placeholder: https://www.bilibili.com/video/BV…/?p=3，看到第 12 分钟
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 为什么推荐？看完可以合上视频试什么？
+      description: 说一个你实际用过的例子。标明适合零基础还是复习，涉及付费或先修要求也请说明。
+      placeholder: 一开始我不懂……这段用了……看完能独立做……题。
+    validations:
+      required: true

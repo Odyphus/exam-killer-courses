@@ -1,0 +1,17 @@
+name: 链接失效或内容纠错
+description: 反馈分集变动、课程下架、付费限制、题号对不上等
+title: "[纠错] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 科目、选段标题或链接
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 具体有什么问题？
+      description: 如有替代链接或正确题号，可一并写上。此处公开，请勿提供个人信息。
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Exam Bank 技能或题目问题
+    url: https://github.com/Odyphus/exam-bank-skill/issues
+    about: 请写清科目、版本、题号和问题。
