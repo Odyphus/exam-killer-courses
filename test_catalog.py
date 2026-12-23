@@ -33,6 +33,12 @@ class Catalog(unittest.TestCase):
             with self.subTest(changes=changes), self.assertRaises(ValueError):
                 validate([self.one | changes])
 
+    def test_mobile_entry_and_form_links(self):
+        for snapshot in (False, True):
+            text = render([self.one], snapshot)
+            for path in ('courses.html#share', 'template=recommend.yml', 'template=fix.yml'):
+                self.assertIn(path, text)
+
     def test_new_course_requires_no_sample(self):
         row = dict(self.one, course='新课')
         row.pop('question', None)

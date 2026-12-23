@@ -21,4 +21,4 @@ python -B catalog.py
 python -B -m unittest -v
 ```
 
-检查只核对字段、链接格式、重复项、样例范围和生成结果。能否访问、讲解是否清楚、题号与内容是否匹配，仍需实际打开核对。技能发版时可用 `python -B catalog.py --snapshot ../exam-bank-skill/skills/exam-bank/references/courses.md` 更新随包索引，随后在技能仓库运行课程与章节测试。
+检查只核对字段、链接格式、重复项、样例范围和生成结果。能否访问、讲解是否清楚、题号与内容是否匹配，仍需实际打开核对。技能发版时可用 `python -B catalog.py --snapshot ../exam-bank-skill/skills/exam-bank/references/courses.md` 更新随包索引。随后在技能仓库运行 `python -B tools/study_assets.py --write` 和 `python -B tools/study_assets.py`，确认选课页和试做页的配套练习同步。

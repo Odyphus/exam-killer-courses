@@ -1,6 +1,6 @@
 # 期末补课指南
 
-**6 门课 · 31 个选段**　[推荐一节课](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml)　·　[报错或失效](https://github.com/Odyphus/exam-bank-courses/issues/new?template=fix.yml)　·　[用 Exam Bank 刷题](https://odyphus.github.io/exam-bank-skill/#study)
+**6 门课 · 31 个选段**　[按时间和卡点找课](https://odyphus.github.io/exam-bank-skill/courses.html)　·　[推荐一节课](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml)　·　[报错或失效](https://github.com/Odyphus/exam-bank-courses/issues/new?template=fix.yml)　·　[用 Exam Bank 刷题](https://odyphus.github.io/exam-bank-skill/#study)
 
 先试一道题。要是连第一步都写不出，就在下表找一个卡点，只看对应那节。关掉视频，拿张白纸做右边的练习。能自己写出第一步，就回题库继续。
 
@@ -74,6 +74,8 @@ AcKing 的这套课分集目录到「查找」为止。想先试排序，可以�
 ## 一起补课
 
 点 [推荐一节课](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml)，写清「我原来卡在哪，哪一段帮我想通了，看完能独立做什么」。有 GitHub 账号就能填，发布后内容公开。请只贴作者公开链接，去掉分享追踪参数，别贴私人笔记、收藏页或聊天截图。
+
+没有 GitHub 账号，可以[复制推荐格式](https://odyphus.github.io/exam-bank-skill/courses.html#share)发给同学。也欢迎从暂时没有选段的章节开始，比如机械波的传播方向、排序算法的稳定性。
 
 收录前核对原页、讲者或发布者、分集、时长和练习是否匹配。现有条目按公开目录与题型选段，未逐节听完。考试范围以本学期老师的说明为准。
 

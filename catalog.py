@@ -60,7 +60,7 @@ def render(rows, snapshot=False):
         groups[r["course"]].append(r)
     lines = [
         "# 期末补课指南" + (" · 离线索引" if snapshot else ""), "",
-        f"**{len(groups)} 门课 · {len(rows)} 个选段**　[推荐一节课]({URL}/issues/new?template=recommend.yml)　·　[报错或失效]({URL}/issues/new?template=fix.yml)　·　[用 Exam Bank 刷题]({SITE}#study)", "",
+        f"**{len(groups)} 门课 · {len(rows)} 个选段**　[按时间和卡点找课]({SITE}courses.html)　·　[推荐一节课]({URL}/issues/new?template=recommend.yml)　·　[报错或失效]({URL}/issues/new?template=fix.yml)　·　[用 Exam Bank 刷题]({SITE}#study)", "",
         "先试一道题。要是连第一步都写不出，就在下表找一个卡点，只看对应那节。关掉视频，拿张白纸做右边的练习。能自己写出第一步，就回题库继续。", "",
         "　·　".join(f"[{k}](#{k})" for k in groups), "",
         "> **先看** 适合刚接触这一章。**例题** 适合动笔时卡住。**速查** 适合学过但忘了某一步。时长按视频分集标注，P 是分集号。链接指向 UP 主原页。试做题号对应 Exam Bank 公开样例。", "",
@@ -86,6 +86,7 @@ def render(rows, snapshot=False):
     lines += [
         "## 一起补课", "",
         f"点 [推荐一节课]({URL}/issues/new?template=recommend.yml)，写清「我原来卡在哪，哪一段帮我想通了，看完能独立做什么」。有 GitHub 账号就能填，发布后内容公开。请只贴作者公开链接，去掉分享追踪参数，别贴私人笔记、收藏页或聊天截图。", "",
+        f"没有 GitHub 账号，可以[复制推荐格式]({SITE}courses.html#share)发给同学。也欢迎从暂时没有选段的章节开始，比如机械波的传播方向、排序算法的稳定性。", "",
         "收录前核对原页、讲者或发布者、分集、时长和练习是否匹配。现有条目按公开目录与题型选段，未逐节听完。考试范围以本学期老师的说明为准。", "",
         f"[维护方式]({URL}/blob/main/CONTRIBUTING.md) · [题库技能](https://github.com/Odyphus/exam-bank-skill) · 本仓库自写代码与说明按 [MIT]({URL}/blob/main/LICENSE) 发布，视频由原作者提供，本仓库只做索引。",
     ]
