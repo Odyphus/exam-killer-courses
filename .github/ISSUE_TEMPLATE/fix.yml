@@ -1,11 +1,11 @@
 name: 链接失效或内容纠错
-description: 反馈分集变动、课程下架、付费限制、题号对不上等
+description: 反馈课程、教材链接失效、介绍不准确或访问条件变化
 title: "[纠错] "
 body:
   - type: input
     id: location
     attributes:
-      label: 科目、选段标题或链接
+      label: 资源名称或原链接
     validations:
       required: true
   - type: textarea

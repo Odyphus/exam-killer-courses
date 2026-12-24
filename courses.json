@@ -1,335 +1,135 @@
 [
   {
+    "category": "数学与运筹",
     "course": "运筹学",
-    "use": "先看",
-    "topic": "线性规划和图解法",
-    "author": "王树尧SJTU",
-    "url": "https://www.bilibili.com/video/BV1Uw411f7WM/?p=2",
-    "duration": "26:04",
-    "when": "第一次建模，分不清目标和限制。",
-    "practice": "自己画可行域，指出目标线往哪边移。",
-    "question": 4
+    "guide": "还不会建模，先看基础教程。会列式却算不下去，选计算课。已经刷过一遍，就用大题合集查漏。",
+    "resources": [
+      {
+        "title": "运筹学应试向基础教程",
+        "author": "王树尧SJTU",
+        "format": "36讲",
+        "url": "https://www.bilibili.com/video/BV1Uw411f7WM/",
+        "why": "把单纯形法的原理和计算分开讲，适合想弄懂为什么换基、如何选主元的同学。"
+      },
+      {
+        "title": "运筹学计算速通",
+        "author": "我家陈生生",
+        "format": "19讲",
+        "url": "https://www.bilibili.com/video/BV1EmrKY8ECv/",
+        "why": "单纯形表有多道例题，运输问题也分方法讲。适合拿张空表跟着算一轮，再自己重做。"
+      },
+      {
+        "title": "运筹学期末大题合集",
+        "author": "乐X9",
+        "format": "16讲",
+        "url": "https://www.bilibili.com/video/BV1m92xBNEZG/",
+        "why": "整套不到一小时，考前可以按题型回顾步骤。动态规划部分只展示答案，初学建议选上一套。"
+      }
+    ]
   },
   {
-    "course": "运筹学",
-    "use": "先看",
-    "topic": "单纯形法原理",
-    "author": "王树尧SJTU",
-    "url": "https://www.bilibili.com/video/BV1Uw411f7WM/?p=3",
-    "duration": "37:24",
-    "when": "会填表，却不知道为什么要换基。",
-    "practice": "说明入基变量增加时，哪几行会限制它。",
-    "question": 15
-  },
-  {
-    "course": "运筹学",
-    "use": "例题",
-    "topic": "单纯形法完整算例",
-    "author": "飞鱼_math",
-    "url": "https://www.bilibili.com/video/BV11f4y1x7sK/",
-    "duration": "20:18",
-    "when": "知道换基规则，独自算第二轮就出错。",
-    "practice": "从空白纸起表，更新基变量和价值系数，再检查最优性。",
-    "question": 17
-  },
-  {
-    "course": "运筹学",
-    "use": "速查",
-    "topic": "单纯形法",
-    "author": "乐X9",
-    "url": "https://www.bilibili.com/video/BV1m92xBNEZG/?p=3",
-    "duration": "7:13",
-    "when": "已经学过，考前想回忆换基顺序。",
-    "practice": "合上视频口述一轮迭代，指出换基后必须更新的量。",
-    "question": 16
-  },
-  {
-    "course": "运筹学",
-    "use": "速查",
-    "topic": "互补松弛",
-    "author": "我家陈生生",
-    "url": "https://www.bilibili.com/video/BV1EmrKY8ECv/?p=8",
-    "duration": "7:40",
-    "when": "写出了对偶问题，却不会利用松弛量。",
-    "practice": "画出一对互补关系，解释哪个量为零。",
-    "question": 42
-  },
-  {
-    "course": "运筹学",
-    "use": "速查",
-    "topic": "运输问题的闭回路",
-    "author": "我家陈生生",
-    "url": "https://www.bilibili.com/video/BV1EmrKY8ECv/?p=14",
-    "duration": "14:43",
-    "when": "知道该入哪格，调整量总算错。",
-    "practice": "标好加减号，再算总运费变化。",
-    "question": 73
-  },
-  {
-    "course": "运筹学",
-    "use": "先看",
-    "topic": "目标规划建模",
-    "author": "王树尧SJTU",
-    "url": "https://www.bilibili.com/video/BV1Uw411f7WM/?p=33",
-    "duration": "28:24",
-    "when": "分不清超额和不足，或不知道该罚哪一个偏差。",
-    "practice": "换一个实际值，独立写出两个偏差变量。",
-    "question": 86
-  },
-  {
-    "course": "运筹学",
-    "use": "先看",
-    "topic": "分支定界法",
-    "author": "王树尧SJTU",
-    "url": "https://www.bilibili.com/video/BV1Uw411f7WM/?p=11",
-    "duration": "15:37",
-    "when": "松弛解有小数，不会分成两个子问题。",
-    "practice": "写两条分支约束，核对整数解有没有漏掉。",
-    "question": 102
-  },
-  {
-    "course": "运筹学",
-    "use": "例题",
-    "topic": "动态规划递推方程",
-    "author": "我家陈生生",
-    "url": "https://www.bilibili.com/video/BV1EmrKY8ECv/?p=19",
-    "duration": "6:47",
-    "when": "已经知道阶段和状态，写不出递推式。",
-    "practice": "写出状态、边界和递推式，再从最优值回推方案。",
-    "question": 130
-  },
-  {
-    "course": "运筹学",
-    "use": "先看",
-    "topic": "不确定型决策",
-    "author": "王树尧SJTU",
-    "url": "https://www.bilibili.com/video/BV1Uw411f7WM/?p=32",
-    "duration": "13:49",
-    "when": "没有概率时，分不清几种决策准则。",
-    "practice": "拿同一张收益表，分别按悲观和乐观准则决策。",
-    "question": 140
-  },
-  {
-    "course": "大学物理",
-    "use": "先看",
-    "topic": "电磁感应定律",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV13VSjBpEFX/",
-    "duration": "16:52",
-    "when": "看到电流就想套公式，没弄清哪个量在变。",
-    "practice": "先写磁通量，再从电流反求磁场变化率。",
-    "question": 1
-  },
-  {
-    "course": "大学物理",
-    "use": "速查",
-    "topic": "自感与互感",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV1ASmqBhEzu/",
-    "duration": "22:20",
-    "when": "拿不准变化的电流和感应电动势在哪个线圈。",
-    "practice": "分别画出一个线圈和两个线圈，标出变化量。",
-    "question": 15
-  },
-  {
-    "course": "大学物理",
-    "use": "先看",
-    "topic": "几何光学与波动光学衔接",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV1vV4y1c7CX/",
-    "duration": "9:48",
-    "when": "几何路程、光程和相位差分不清。",
-    "practice": "用自己的话解释同一段路换成玻璃会改变什么。",
-    "question": 186
-  },
-  {
-    "course": "大学物理",
-    "use": "例题",
-    "topic": "双缝干涉",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV1D14y1N7Re/",
-    "duration": "17:38",
-    "when": "题目把空气换成介质，就不会算明暗纹。",
-    "practice": "画两条光路，写出到同一点的光程差。",
-    "question": 191
-  },
-  {
-    "course": "大学物理",
-    "use": "速查",
-    "topic": "劈尖、牛顿环和干涉仪",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV1p84y147hZ/",
-    "duration": "16:40",
-    "when": "薄膜反射多了半个波长，却不知道从哪里来。",
-    "practice": "标出两处反射，分别判断有无相位突变。",
-    "question": 205
-  },
-  {
-    "course": "大学物理",
-    "use": "速查",
-    "topic": "单缝衍射",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV1P84y147LT/",
-    "duration": "8:10",
-    "when": "容易混淆单缝暗纹和双缝亮纹。",
-    "practice": "遮住公式，画出第一条暗纹对应的几何关系。",
-    "question": 253
-  },
-  {
-    "course": "大学物理",
-    "use": "速查",
-    "topic": "光栅衍射",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV1MR4y167Jy/",
-    "duration": "7:04",
-    "when": "分不清缝宽、光栅常数和缝数。",
-    "practice": "说明哪个长度决定主极大的方向。",
-    "question": 259
-  },
-  {
-    "course": "数据结构与算法",
-    "use": "先看",
-    "topic": "绪论与线性表",
-    "author": "AcKing信奥编程",
-    "url": "https://www.bilibili.com/video/BV11N4y1W7QX/?p=1",
-    "duration": "26:11",
-    "when": "刚学链表，容易把存储方式当成逻辑结构。",
-    "practice": "画三个结点，演示改变两条指针的先后顺序。",
-    "question": 8
-  },
-  {
-    "course": "数据结构与算法",
-    "use": "先看",
-    "topic": "栈和队列",
-    "author": "AcKing信奥编程",
-    "url": "https://www.bilibili.com/video/BV11N4y1W7QX/?p=2",
-    "duration": "15:16",
-    "when": "入栈下标经常差一。",
-    "practice": "指定 top 的含义，手推空栈到第二次入栈。",
-    "question": 17
-  },
-  {
-    "course": "数据结构与算法",
-    "use": "速查",
-    "topic": "数组和广义表",
-    "author": "AcKing信奥编程",
-    "url": "https://www.bilibili.com/video/BV11N4y1W7QX/?p=4",
-    "duration": "22:43",
-    "when": "多维数组的地址公式记混。",
-    "practice": "标出变化最快的一维，数出前面有几个元素。",
-    "question": 32
-  },
-  {
-    "course": "数据结构与算法",
-    "use": "先看",
-    "topic": "树与二叉树",
-    "author": "AcKing信奥编程",
-    "url": "https://www.bilibili.com/video/BV11N4y1W7QX/?p=5",
-    "duration": "20:24",
-    "when": "能背遍历顺序，反推树形就卡住。",
-    "practice": "各画一棵单支树和有分叉的树，比较遍历序列。",
-    "question": 49
-  },
-  {
-    "course": "数据结构与算法",
-    "use": "先看",
-    "topic": "图",
-    "author": "AcKing信奥编程",
-    "url": "https://www.bilibili.com/video/BV11N4y1W7QX/?p=6",
-    "duration": "25:09",
-    "when": "看到邻接矩阵，不知道怎么开始遍历。",
-    "practice": "按题目指定的访问顺序，手推队列或递归栈。",
-    "question": 71
-  },
-  {
-    "course": "数据结构与算法",
-    "use": "速查",
-    "topic": "查找",
-    "author": "AcKing信奥编程",
-    "url": "https://www.bilibili.com/video/BV11N4y1W7QX/?p=7",
-    "duration": "25:34",
-    "when": "只记得复杂度，忘了折半查找的前提。",
-    "practice": "换成有序链表，解释取中点的时间开销。",
-    "question": 101
-  },
-  {
+    "category": "数学与运筹",
     "course": "复变函数与积分变换",
-    "use": "先看",
-    "topic": "复数及其运算",
-    "author": "小严是个老实人",
-    "url": "https://www.bilibili.com/video/BV19M4y1L7hd/",
-    "duration": "20:42",
-    "when": "刚开始复习，模、辐角和指数形式分不清。",
-    "practice": "用两种形式写出负实轴上一点，说明辐角的取值约定。"
+    "guide": "复变和积分变换都要考，可以跟张云翼把两部分串起来。只想补复变里的计算，先看小严。",
+    "resources": [
+      {
+        "title": "复变函数与积分变换速成",
+        "author": "张云翼_like",
+        "format": "10讲",
+        "url": "https://www.bilibili.com/video/BV13NHy6PEuX/",
+        "why": "从复数、解析函数讲到傅里叶和拉普拉斯变换，适合按考试范围快速梳理各章的联系。"
+      },
+      {
+        "title": "复变函数速成",
+        "author": "小严是个老实人",
+        "format": "合集",
+        "url": "https://www.bilibili.com/video/BV19M4y1L7hd/",
+        "why": "泰勒级数、洛朗级数和留数计算都有配套习题。适合已经背过公式，遇到积分仍不知道从哪下手的人。"
+      }
+    ]
   },
   {
-    "course": "复变函数与积分变换",
-    "use": "速查",
-    "topic": "留数",
-    "author": "张云翼_like",
-    "url": "https://www.bilibili.com/video/BV13NHy6PEuX/?p=6",
-    "duration": "19:41",
-    "when": "分不清不同阶极点该怎么求留数。",
-    "practice": "找一道分式，先判极点阶数，再从展开式核对留数。"
-  },
-  {
-    "course": "复变函数与积分变换",
-    "use": "速查",
-    "topic": "拉普拉斯变换",
-    "author": "张云翼_like",
-    "url": "https://www.bilibili.com/video/BV13NHy6PEuX/?p=10",
-    "duration": "32:42",
-    "when": "会背正变换表，却不会处理初值。",
-    "practice": "挑一道课内微分方程，写出变换后的等式并代回初值。"
-  },
-  {
-    "course": "模拟电子技术",
-    "use": "例题",
-    "topic": "基本放大电路分析",
-    "author": "电气工程杨",
-    "url": "https://www.bilibili.com/video/BV1jp4y1F77C/",
-    "duration": "16:51",
-    "when": "把静态工作点和交流增益混在一起。",
-    "practice": "在同一张电路图上分别画直流通路和微变等效电路。"
-  },
-  {
-    "course": "模拟电子技术",
-    "use": "速查",
-    "topic": "负反馈的四种基本组态",
-    "author": "电气工程杨",
-    "url": "https://www.bilibili.com/video/BV12j411a7Fd/",
-    "duration": "6:41",
-    "when": "分不清输入混合和输出取样。",
-    "practice": "指出反馈从哪里取、回到哪里，再判断组态。"
-  },
-  {
-    "course": "模拟电子技术",
-    "use": "先看",
-    "topic": "整流电路与滤波电路",
-    "author": "mcoc-小马",
-    "url": "https://www.bilibili.com/video/BV1LK411B7hb/",
-    "duration": "37:01",
-    "when": "不清楚哪个半周二极管导通。",
-    "practice": "在原图上标两条电流路径，画出电容充放电时的波形。"
-  },
-  {
+    "category": "数学与运筹",
     "course": "概率论与数理统计",
-    "use": "先看",
-    "topic": "随机事件与概率",
-    "author": "张云翼_like",
-    "url": "https://www.bilibili.com/video/BV1VHev6yEyf/?p=1",
-    "duration": "26:17",
-    "when": "已知条件变了，仍然沿用原来的分母。",
-    "practice": "掷一枚公平骰子，已知偶数，列出新的样本空间再求大于 3 的概率。"
+    "guide": "如果一看到题就纠结该套哪个分布，先把随机变量的部分理顺，再看估计和检验。",
+    "resources": [
+      {
+        "title": "概率论与数理统计速成",
+        "author": "张云翼_like",
+        "format": "8讲",
+        "url": "https://www.bilibili.com/video/BV1VHev6yEyf/",
+        "why": "从随机事件讲到假设检验，一个章节一讲。适合对着教材目录，把漏学的章节补上。"
+      }
+    ]
   },
   {
-    "course": "概率论与数理统计",
-    "use": "速查",
-    "topic": "假设检验",
-    "author": "张云翼_like",
-    "url": "https://www.bilibili.com/video/BV1VHev6yEyf/?p=8",
-    "duration": "15:26",
-    "when": "看到单侧和双侧检验就混乱。",
-    "practice": "写出原假设与备择假设，画出拒绝域并用题意解释结论。"
+    "category": "物理与电子",
+    "course": "大学物理",
+    "guide": "大物考到哪一部分，就选对应的课。电磁学先理清物理量的关系，光学先分清实验装置。",
+    "resources": [
+      {
+        "title": "大物电磁学速成",
+        "author": "小严是个老实人",
+        "format": "31讲",
+        "url": "https://www.bilibili.com/video/BV1VKtgzTEZz/",
+        "why": "从场强、磁通量一路讲到感应电动势。适合公式记得住，却常把场、通量和变化率混在一起的人。"
+      },
+      {
+        "title": "大物光学速成",
+        "author": "小严是个老实人",
+        "format": "7讲",
+        "url": "https://www.bilibili.com/video/BV1vV4y1c7CX/",
+        "why": "把双缝干涉、薄膜干涉和衍射放在一套课里。建议对着装置图比较每道题的光程差从哪里来。"
+      }
+    ]
+  },
+  {
+    "category": "物理与电子",
+    "course": "模拟电子技术",
+    "guide": "复习模电时，可以先把放大电路的输入、输出和信号路径画清楚，再看负反馈怎么改变它们。",
+    "resources": [
+      {
+        "title": "模电速通",
+        "author": "电气工程杨",
+        "format": "26讲",
+        "url": "https://www.bilibili.com/video/BV11p4y1K76m/",
+        "why": "从 PN 结、二极管讲到放大电路、反馈和运放。适合看着电路图补基础，再跟着例题练分析。"
+      }
+    ]
+  },
+  {
+    "category": "计算机",
+    "course": "数据结构与算法",
+    "guide": "想按教材复习就选视频。指针怎么走、交换后数组怎么变，看动画更直观。",
+    "resources": [
+      {
+        "title": "大学数据结构期末总复习",
+        "author": "AcKing信奥编程",
+        "format": "7讲",
+        "url": "https://www.bilibili.com/video/BV11N4y1W7QX/",
+        "why": "从线性表讲到树、图和查找，适合笔试前梳理基本操作。目录到查找为止，排序可以接着看下面的书。"
+      },
+      {
+        "title": "Hello 算法",
+        "author": "靳宇栋",
+        "format": "开源教材",
+        "url": "https://www.hello-algo.com/",
+        "why": "有动画和多种语言的代码。第 11 章讲排序，可以先在纸上推一轮快排，再对照动画检查每次交换。"
+      }
+    ]
+  },
+  {
+    "category": "学习方法",
+    "course": "备考与记忆",
+    "guide": "刚看懂答案，合上书就不会做，可以从主动回忆和间隔重复开始。",
+    "resources": [
+      {
+        "title": "高效备考技巧大师课",
+        "author": "Ali Abdaal",
+        "format": "6讲",
+        "url": "https://www.bilibili.com/video/BV1fc7tzTE4t/",
+        "why": "从理解知识到安排复习、保持专注，适合想改进刷题方法的同学。看完就拿一道昨天做错的题试试。"
+      }
+    ]
   }
 ]

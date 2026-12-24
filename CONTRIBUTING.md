@@ -1,19 +1,22 @@
-# 怎样补一节课
+# 给 Exam Killer 共享资源库推荐资料
 
-**直接填 [推荐表](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml) 即可。** 说清自己卡在哪、视频哪一段有帮助、关掉视频后能独立完成什么。失效、改分集、试看限制和题号错误用 [纠错表](https://github.com/Odyphus/exam-bank-courses/issues/new?template=fix.yml)。
+[填写分享表](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml)，写上科目、资源原链接和一两句话推荐。整套课程、开放教材、图解教程都可以。新学科也欢迎，不用逐集列目录。
 
-例如，想推荐单纯形法，可以写「我知道挑最大的正检验数，却不懂为什么要比右端项。第三节用一组资源约束解释了什么时候会先耗尽。看完我能在一张新表上选出主元，并解释排除哪些行。」请附公开原链接和准确的分集或时间点。
+> 数据结构与算法 · [Hello 算法](https://www.hello-algo.com/)
+>
+> 推荐给一看快排代码就分不清两个指针怎么走的同学。书里可以对照动画和代码，自己推一轮再检查。
 
-## 如何决定收不收
+已有资源的链接或介绍有误，请填[纠错表](https://github.com/Odyphus/exam-bank-courses/issues/new?template=fix.yml)。技能和题目本身的问题请到 [Exam Killer 主仓库](https://github.com/Odyphus/exam-bank-skill/issues)反馈。
 
-1. 先核实发布者、标题、分集、时长和访问条件。只收可直接定位的公开课段，避开只有广告、答案展示或付费预告的片段。若无法检查原页，先保留在讨论里。
-2. 对照对应练习，判断内容是否匹配。相同讲法优先保留定位清楚、跳步少、能帮学生独立作答的版本。不同讲法请说明各自适合谁。不能仅凭播放量、标题或收藏次数推荐。
-3. 确认介绍是自己写的，没有个人信息、转载附件或分享追踪参数。平台和视频内的课程安排不决定学校的考试范围。
-4. 维护者核对后合并，提交 Issue 不会自动入选。涉及其他平台时可先在 Issue 里推荐，经核对后再扩展网址校验。
+## 怎样选资源
 
-## 直接提 Pull Request
+1. 先打开作者或发布机构的原页，核实标题、作者、内容范围和访问条件。合集用整套课的入口。若合集列表要求验证，可用带有完整合集目录的第一讲。去掉个人分享参数。只分享链接，不搬运内容。
+2. 同一套课只列一次。先讲清适合怎样的同学，再写一个具体理由。已有同类推荐时，说明更适合什么情况。根据课程目录整理的建议不要写成亲历。
+3. 仓库公开，别提交私密笔记、联系方式或个人收藏记录。维护者核对后合并。遇到新平台，先核对公开原址，再在两边的链接校验中扩展支持范围。
 
-在 `courses.json` 参照相似条目新增一条。一个分集对应一条，使用完整 BV 链接。时长按「分:秒」，`question` 只用于能对应公开样例的原题号，没有样例就省略。更新目录后一起提交数据和 README。
+## 直接提交修改
+
+在 `courses.json` 找到对应科目，在 `resources` 下补一条。新学科写好分类、科目、简短选课建议和至少一份资源。整个目录由同一份数据生成。
 
 ```sh
 python -B catalog.py --write
@@ -21,4 +24,10 @@ python -B catalog.py
 python -B -m unittest -v
 ```
 
-检查只核对字段、链接格式、重复项、样例范围和生成结果。能否访问、讲解是否清楚、题号与内容是否匹配，仍需实际打开核对。技能发版时可用 `python -B catalog.py --snapshot ../exam-bank-skill/skills/exam-bank/references/courses.md` 更新随包索引。随后在技能仓库运行 `python -B tools/study_assets.py --write` 和 `python -B tools/study_assets.py`，确认选课页和试做页的配套练习同步。
+请把数据和生成的 README 一起提交。自动测试检查格式、重复、链接和目录一致性，内容与访问条件仍需打开原页确认。
+
+## 维护者同步到主项目
+
+`lessons.json` 只服务于按题号或知识点找讲解。它保留分集时长与旧题号，不会出现在共享仓库首页。分享新课程无需补充这个文件。
+
+两个仓库放在同一目录时，在本仓库运行 `python -B catalog.py --snapshot ../exam-bank-skill/skills/exam-bank/references/courses.md`。再到主仓库运行 `python -B tools/study_assets.py --write` 和 `python -B tools/study_assets.py`。共享目录只在 GitHub 发布。主项目同步技能内的只读索引，试做页继续按题号指向讲解。
