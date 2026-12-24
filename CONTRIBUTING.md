@@ -30,4 +30,4 @@ python -B -m unittest -v
 
 `lessons.json` 只服务于按题号或知识点找讲解。它保留分集时长与旧题号，不会出现在共享仓库首页。分享新课程无需补充这个文件。
 
-两个仓库放在同一目录时，在本仓库运行 `python -B catalog.py --snapshot ../exam-bank-skill/skills/exam-bank/references/courses.md`。再到主仓库运行 `python -B tools/study_assets.py --write` 和 `python -B tools/study_assets.py`。共享目录只在 GitHub 发布。主项目同步技能内的只读索引，试做页继续按题号指向讲解。
+两个仓库放在同一目录时，在本仓库运行 `python -B catalog.py --snapshot ../exam-bank-skill/skills/exam-killer/references/courses.md`。再到主仓库运行 `python -B tools/study_assets.py --write` 和 `python -B tools/study_assets.py`。共享目录只在 GitHub 发布。主项目同步技能内的只读索引，试做页继续按题号指向讲解。
