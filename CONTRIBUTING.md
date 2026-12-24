@@ -1,12 +1,15 @@
 # 给 Exam Killer 共享资源库推荐资料
 
-[填写分享表](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)，写上科目、资源原链接和一两句话推荐。整套课程、开放教材、图解教程都可以。新学科也欢迎，不用逐集列目录。
+**推荐课程有两种方式，选一种就行。**
+
+- [提 Issue 推荐课程](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)。写上科目、原课链接和一两句话推荐。整套课程、开放教材、图解教程都可以。新学科也欢迎，不用逐集列目录。
+- [提交 Pull Request（PR）](#直接提交修改)。在自己的仓库副本里补上资源，更新目录后向本仓库的 `main` 分支提交修改。
 
 > 数据结构与算法 · [Hello 算法](https://www.hello-algo.com/)
 >
 > 推荐给一看快排代码就分不清两个指针怎么走的同学。书里可以对照动画和代码，自己推一轮再检查。
 
-已有资源的链接或介绍有误，请填[纠错表](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)。技能和题目本身的问题请到 [Exam Killer 主仓库](https://github.com/Odyphus/exam-killer/issues)反馈。
+已有资源的链接或介绍有误，请填[纠错表](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)。Skill 还在早期阶段，欢迎到主仓库[提改进建议](https://github.com/Odyphus/exam-killer/issues/new?template=suggestion.yml)或[反馈问题和错题](https://github.com/Odyphus/exam-killer/issues/new?template=problem.yml)。
 
 ## 怎样选资源
 
@@ -16,7 +19,7 @@
 
 ## 直接提交修改
 
-在 `courses.json` 找到对应科目，在 `resources` 下补一条。新学科写好分类、科目、简短选课建议和至少一份资源。整个目录由同一份数据生成。
+先 [Fork 共享资源库](https://github.com/Odyphus/exam-killer-courses/fork)，将副本克隆到电脑。在 [courses.json](courses.json) 找到对应科目，参考已有条目在 `resources` 下补一条。新学科写好分类、科目、简短选课建议和至少一份资源。进入仓库目录运行下面三条命令。
 
 ```sh
 python -B catalog.py --write
@@ -24,7 +27,7 @@ python -B catalog.py
 python -B -m unittest -v
 ```
 
-请把数据和生成的 README 一起提交。自动测试检查格式、重复、链接和目录一致性，内容与访问条件仍需打开原页确认。
+把 `courses.json` 和生成的 `README.md` 一起提交并推送到自己的副本，再[发起 PR](https://github.com/Odyphus/exam-killer-courses/compare)，选择自己的分支与本仓库的 `main` 比较。自动测试检查格式、重复、链接和目录一致性，内容与访问条件仍需打开原页确认。
 
 ## 维护者同步到主项目
 

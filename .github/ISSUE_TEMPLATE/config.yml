@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Exam Killer 技能或题目问题
-    url: https://github.com/Odyphus/exam-killer/issues
-    about: 请写清科目、版本、题号和问题。
+  - name: 直接提交课程推荐 PR
+    url: https://github.com/Odyphus/exam-killer-courses/blob/main/CONTRIBUTING.md
+    about: 看看如何把好课加入共享目录。
+  - name: 给 Exam Killer 提优化建议
+    url: https://github.com/Odyphus/exam-killer/issues/new?template=suggestion.yml
+    about: 告诉我们哪一步还可以做得更好。
+  - name: 反馈 Skill 使用问题或错题
+    url: https://github.com/Odyphus/exam-killer/issues/new?template=problem.yml
+    about: 请简述遇到的问题。错题请附科目和题号。

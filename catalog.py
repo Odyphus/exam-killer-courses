@@ -99,7 +99,8 @@ def render(subjects, lessons=None):
     lines = [
         "# Exam Killer · 共享资源库", "",
         "[Exam Killer · 考试终结者](https://github.com/Odyphus/exam-killer) 的课程和教材分享区。选一门课，看看哪份资源适合你。点标题直达原课或在线教材。", "",
-        f"**{len(groups)} 类 · {len(subjects)} 个主题 · {total} 份资源**　[分享资源]({URL}/issues/new?template=recommend.yml)　·　[纠错]({URL}/issues/new?template=fix.yml)", "",
+        f"**{len(groups)} 类 · {len(subjects)} 个主题 · {total} 份资源**　[纠错]({URL}/issues/new?template=fix.yml)", "",
+        f"**有哪门课帮你听懂了一个难点？** 共享资源库刚起步，收录的课程还很少。欢迎[提 Issue 推荐课程]({URL}/issues/new?template=recommend.yml)，也可以[直接提交 PR]({URL}/blob/main/CONTRIBUTING.md)。附上科目、原课链接和一两句推荐理由就好。新学科也欢迎。", "",
     ]
     for category, entries in groups.items():
         links = "　·　".join("[{0}](#{0})".format(s["course"]) for s in entries)
@@ -114,10 +115,12 @@ def render(subjects, lessons=None):
             lines.append("")
     lines += [
         "## 参与分享", "",
-        f"欢迎[分享一份资源]({URL}/issues/new?template=recommend.yml)。写下科目、原链接，再用一两句话讲讲适合谁、为什么推荐。整套公开课、开放教材和图解教程都欢迎，无需整理分集。", "",
+        f"- [提 Issue]({URL}/issues/new?template=recommend.yml)　填一张简短的推荐表就行。整套公开课、开放教材和图解教程都欢迎，无需整理分集。",
+        f"- [提交 PR]({URL}/blob/main/CONTRIBUTING.md)　把推荐补进 `courses.json`，生成目录后一起提交。", "",
         "没有 GitHub 账号也可以复制下面这段话，发给同学。", "",
         "~~~text", "复习【科目】时，我用过【资源名称】。推荐给【适合谁】，因为【具体原因】。", "原链接【作者或发布机构的网址】", "~~~", "",
         f"发现链接失效、内容变动或访问限制，请[告诉我们]({URL}/issues/new?template=fix.yml)。", "",
+        "Exam Killer 这个 Skill 还在早期阶段。使用中有想法或遇到问题，欢迎到主仓库提 Issue [给出优化建议](https://github.com/Odyphus/exam-killer/issues/new?template=suggestion.yml) 或 [反馈问题](https://github.com/Odyphus/exam-killer/issues/new?template=problem.yml)。", "",
         f"[一刷和二刷的原理]({SITE}#methods)　·　[三科练习册]({SITE}#samples)　·　[维护方式]({URL}/blob/main/CONTRIBUTING.md)　·　[返回主仓库](https://github.com/Odyphus/exam-killer)", "",
         f"本站只分享公开原链接。课程与教材归各自作者所有，仓库自写代码和说明按 [MIT]({URL}/blob/main/LICENSE) 发布。",
     ]

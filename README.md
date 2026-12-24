@@ -2,7 +2,9 @@
 
 [Exam Killer · 考试终结者](https://github.com/Odyphus/exam-killer) 的课程和教材分享区。选一门课，看看哪份资源适合你。点标题直达原课或在线教材。
 
-**4 类 · 7 个主题 · 12 份资源**　[分享资源](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)　·　[纠错](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)
+**4 类 · 7 个主题 · 12 份资源**　[纠错](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)
+
+**有哪门课帮你听懂了一个难点？** 共享资源库刚起步，收录的课程还很少。欢迎[提 Issue 推荐课程](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)，也可以[直接提交 PR](https://github.com/Odyphus/exam-killer-courses/blob/main/CONTRIBUTING.md)。附上科目、原课链接和一两句推荐理由就好。新学科也欢迎。
 
 - **数学与运筹**　[运筹学](#运筹学)　·　[复变函数与积分变换](#复变函数与积分变换)　·　[概率论与数理统计](#概率论与数理统计)
 - **物理与电子**　[大学物理](#大学物理)　·　[模拟电子技术](#模拟电子技术)
@@ -80,7 +82,8 @@
 
 ## 参与分享
 
-欢迎[分享一份资源](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)。写下科目、原链接，再用一两句话讲讲适合谁、为什么推荐。整套公开课、开放教材和图解教程都欢迎，无需整理分集。
+- [提 Issue](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)　填一张简短的推荐表就行。整套公开课、开放教材和图解教程都欢迎，无需整理分集。
+- [提交 PR](https://github.com/Odyphus/exam-killer-courses/blob/main/CONTRIBUTING.md)　把推荐补进 `courses.json`，生成目录后一起提交。
 
 没有 GitHub 账号也可以复制下面这段话，发给同学。
 
@@ -90,6 +93,8 @@
 ~~~
 
 发现链接失效、内容变动或访问限制，请[告诉我们](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)。
+
+Exam Killer 这个 Skill 还在早期阶段。使用中有想法或遇到问题，欢迎到主仓库提 Issue [给出优化建议](https://github.com/Odyphus/exam-killer/issues/new?template=suggestion.yml) 或 [反馈问题](https://github.com/Odyphus/exam-killer/issues/new?template=problem.yml)。
 
 [一刷和二刷的原理](https://odyphus.github.io/exam-killer/#methods)　·　[三科练习册](https://odyphus.github.io/exam-killer/#samples)　·　[维护方式](https://github.com/Odyphus/exam-killer-courses/blob/main/CONTRIBUTING.md)　·　[返回主仓库](https://github.com/Odyphus/exam-killer)
 

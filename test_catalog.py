@@ -50,6 +50,10 @@ class Catalog(unittest.TestCase):
             self.assertIn(part, page)
         for name in ("recommend.yml", "fix.yml"):
             self.assertTrue((ROOT/".github/ISSUE_TEMPLATE"/name).is_file())
+        self.assertIn("提交 PR", page)
+        self.assertIn("exam-killer-courses/blob/main/CONTRIBUTING.md", page)
+        for form in ("suggestion.yml", "problem.yml"):
+            self.assertIn("exam-killer/issues/new?template="+form, page)
 
     def test_reject_duplicate_subjects_and_resources(self):
         for change in ([self.subject, self.subject], [dict(self.subject, resources=[self.item,self.item])]):
