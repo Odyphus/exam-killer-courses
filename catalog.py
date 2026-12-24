@@ -62,6 +62,7 @@ def render(rows, snapshot=False):
         "# 期末补课指南" + (" · 离线索引" if snapshot else ""), "",
         f"**{len(groups)} 门课 · {len(rows)} 个选段**　[按时间和卡点找课]({SITE}courses.html)　·　[推荐一节课]({URL}/issues/new?template=recommend.yml)　·　[报错或失效]({URL}/issues/new?template=fix.yml)　·　[用 Exam Bank 刷题]({SITE}#study)", "",
         "先试一道题。要是连第一步都写不出，就在下表找一个卡点，只看对应那节。关掉视频，拿张白纸做右边的练习。能自己写出第一步，就回题库继续。", "",
+        f"看懂了却做不出来？可以先看 Ali Abdaal 讲[主动回忆和间隔重复]({SITE}#methods)，再回到手里的题。", "",
         "　·　".join(f"[{k}](#{k})" for k in groups), "",
         "> **先看** 适合刚接触这一章。**例题** 适合动笔时卡住。**速查** 适合学过但忘了某一步。时长按视频分集标注，P 是分集号。链接指向 UP 主原页。试做题号对应 Exam Bank 公开样例。", "",
     ]

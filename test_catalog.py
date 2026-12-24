@@ -13,6 +13,8 @@ class Catalog(unittest.TestCase):
         for row in self.rows:
             self.assertIn('](' + row['url'] + ')', html)
         self.assertIn('practice.html?course=or&n=15)', html)
+        for guide in (html, render(self.rows, snapshot=True)):
+            self.assertIn('https://odyphus.github.io/exam-bank-skill/#methods)', guide)
         self.assertEqual(html, (ROOT / 'README.md').read_text('utf8'))
         for name in ('recommend.yml', 'fix.yml'):
             self.assertIn('/issues/new?template=' + name, html)
