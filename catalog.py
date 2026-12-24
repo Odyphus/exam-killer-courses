@@ -6,8 +6,8 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parent
-URL = "https://github.com/Odyphus/exam-bank-courses"
-SITE = "https://odyphus.github.io/exam-bank-skill/"
+URL = "https://github.com/Odyphus/exam-killer-courses"
+SITE = "https://odyphus.github.io/exam-killer/"
 SAMPLES = {"运筹学": ("or", 150), "大学物理": ("ph", 294), "数据结构与算法": ("ds", 160)}
 FIELDS = {"course", "use", "topic", "author", "url", "duration", "when", "practice"}
 
@@ -98,7 +98,7 @@ def render(subjects, lessons=None):
     total = sum(len(s["resources"]) for s in subjects)
     lines = [
         "# Exam Killer · 共享资源库", "",
-        "[Exam Killer · 考试终结者](https://github.com/Odyphus/exam-bank-skill) 的课程和教材分享区。选一门课，看看哪份资源适合你。点标题直达原课或在线教材。", "",
+        "[Exam Killer · 考试终结者](https://github.com/Odyphus/exam-killer) 的课程和教材分享区。选一门课，看看哪份资源适合你。点标题直达原课或在线教材。", "",
         f"**{len(groups)} 类 · {len(subjects)} 个主题 · {total} 份资源**　[分享资源]({URL}/issues/new?template=recommend.yml)　·　[纠错]({URL}/issues/new?template=fix.yml)", "",
     ]
     for category, entries in groups.items():
@@ -118,7 +118,7 @@ def render(subjects, lessons=None):
         "没有 GitHub 账号也可以复制下面这段话，发给同学。", "",
         "~~~text", "复习【科目】时，我用过【资源名称】。推荐给【适合谁】，因为【具体原因】。", "原链接【作者或发布机构的网址】", "~~~", "",
         f"发现链接失效、内容变动或访问限制，请[告诉我们]({URL}/issues/new?template=fix.yml)。", "",
-        f"[一刷和二刷的原理]({SITE}#methods)　·　[三科练习册]({SITE}#samples)　·　[维护方式]({URL}/blob/main/CONTRIBUTING.md)　·　[返回主仓库](https://github.com/Odyphus/exam-bank-skill)", "",
+        f"[一刷和二刷的原理]({SITE}#methods)　·　[三科练习册]({SITE}#samples)　·　[维护方式]({URL}/blob/main/CONTRIBUTING.md)　·　[返回主仓库](https://github.com/Odyphus/exam-killer)", "",
         f"本站只分享公开原链接。课程与教材归各自作者所有，仓库自写代码和说明按 [MIT]({URL}/blob/main/LICENSE) 发布。",
     ]
     if lessons is not None:

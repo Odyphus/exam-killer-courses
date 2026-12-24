@@ -1,12 +1,12 @@
 # 给 Exam Killer 共享资源库推荐资料
 
-[填写分享表](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml)，写上科目、资源原链接和一两句话推荐。整套课程、开放教材、图解教程都可以。新学科也欢迎，不用逐集列目录。
+[填写分享表](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)，写上科目、资源原链接和一两句话推荐。整套课程、开放教材、图解教程都可以。新学科也欢迎，不用逐集列目录。
 
 > 数据结构与算法 · [Hello 算法](https://www.hello-algo.com/)
 >
 > 推荐给一看快排代码就分不清两个指针怎么走的同学。书里可以对照动画和代码，自己推一轮再检查。
 
-已有资源的链接或介绍有误，请填[纠错表](https://github.com/Odyphus/exam-bank-courses/issues/new?template=fix.yml)。技能和题目本身的问题请到 [Exam Killer 主仓库](https://github.com/Odyphus/exam-bank-skill/issues)反馈。
+已有资源的链接或介绍有误，请填[纠错表](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)。技能和题目本身的问题请到 [Exam Killer 主仓库](https://github.com/Odyphus/exam-killer/issues)反馈。
 
 ## 怎样选资源
 
@@ -30,4 +30,4 @@ python -B -m unittest -v
 
 `lessons.json` 只服务于按题号或知识点找讲解。它保留分集时长与旧题号，不会出现在共享仓库首页。分享新课程无需补充这个文件。
 
-两个仓库放在同一目录时，在本仓库运行 `python -B catalog.py --snapshot ../exam-bank-skill/skills/exam-killer/references/courses.md`。再到主仓库运行 `python -B tools/study_assets.py --write` 和 `python -B tools/study_assets.py`。共享目录只在 GitHub 发布。主项目同步技能内的只读索引，试做页继续按题号指向讲解。
+两个仓库放在同一目录时，在本仓库运行 `python -B catalog.py --snapshot ../exam-killer/skills/exam-killer/references/courses.md`。再到主仓库运行 `python -B tools/study_assets.py --write` 和 `python -B tools/study_assets.py`。共享目录只在 GitHub 发布。主项目同步技能内的只读索引，试做页继续按题号指向讲解。

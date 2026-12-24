@@ -46,7 +46,7 @@ class Catalog(unittest.TestCase):
         self.assertIn(group["guide"], page)
         self.assertNotIn("practice.html?", page)
         self.assertNotIn("courses.html", page)
-        for part in ("#methods)", "~~~text", "Odyphus/exam-bank-skill)", "template=recommend.yml","template=fix.yml"):
+        for part in ("#methods)", "~~~text", "Odyphus/exam-killer)", "template=recommend.yml","template=fix.yml"):
             self.assertIn(part, page)
         for name in ("recommend.yml", "fix.yml"):
             self.assertTrue((ROOT/".github/ISSUE_TEMPLATE"/name).is_file())

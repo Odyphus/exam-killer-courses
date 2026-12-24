@@ -1,8 +1,8 @@
 # Exam Killer · 共享资源库
 
-[Exam Killer · 考试终结者](https://github.com/Odyphus/exam-bank-skill) 的课程和教材分享区。选一门课，看看哪份资源适合你。点标题直达原课或在线教材。
+[Exam Killer · 考试终结者](https://github.com/Odyphus/exam-killer) 的课程和教材分享区。选一门课，看看哪份资源适合你。点标题直达原课或在线教材。
 
-**4 类 · 7 个主题 · 12 份资源**　[分享资源](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml)　·　[纠错](https://github.com/Odyphus/exam-bank-courses/issues/new?template=fix.yml)
+**4 类 · 7 个主题 · 12 份资源**　[分享资源](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)　·　[纠错](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)
 
 - **数学与运筹**　[运筹学](#运筹学)　·　[复变函数与积分变换](#复变函数与积分变换)　·　[概率论与数理统计](#概率论与数理统计)
 - **物理与电子**　[大学物理](#大学物理)　·　[模拟电子技术](#模拟电子技术)
@@ -80,7 +80,7 @@
 
 ## 参与分享
 
-欢迎[分享一份资源](https://github.com/Odyphus/exam-bank-courses/issues/new?template=recommend.yml)。写下科目、原链接，再用一两句话讲讲适合谁、为什么推荐。整套公开课、开放教材和图解教程都欢迎，无需整理分集。
+欢迎[分享一份资源](https://github.com/Odyphus/exam-killer-courses/issues/new?template=recommend.yml)。写下科目、原链接，再用一两句话讲讲适合谁、为什么推荐。整套公开课、开放教材和图解教程都欢迎，无需整理分集。
 
 没有 GitHub 账号也可以复制下面这段话，发给同学。
 
@@ -89,8 +89,8 @@
 原链接【作者或发布机构的网址】
 ~~~
 
-发现链接失效、内容变动或访问限制，请[告诉我们](https://github.com/Odyphus/exam-bank-courses/issues/new?template=fix.yml)。
+发现链接失效、内容变动或访问限制，请[告诉我们](https://github.com/Odyphus/exam-killer-courses/issues/new?template=fix.yml)。
 
-[一刷和二刷的原理](https://odyphus.github.io/exam-bank-skill/#methods)　·　[三科练习册](https://odyphus.github.io/exam-bank-skill/#samples)　·　[维护方式](https://github.com/Odyphus/exam-bank-courses/blob/main/CONTRIBUTING.md)　·　[返回主仓库](https://github.com/Odyphus/exam-bank-skill)
+[一刷和二刷的原理](https://odyphus.github.io/exam-killer/#methods)　·　[三科练习册](https://odyphus.github.io/exam-killer/#samples)　·　[维护方式](https://github.com/Odyphus/exam-killer-courses/blob/main/CONTRIBUTING.md)　·　[返回主仓库](https://github.com/Odyphus/exam-killer)
 
-本站只分享公开原链接。课程与教材归各自作者所有，仓库自写代码和说明按 [MIT](https://github.com/Odyphus/exam-bank-courses/blob/main/LICENSE) 发布。
+本站只分享公开原链接。课程与教材归各自作者所有，仓库自写代码和说明按 [MIT](https://github.com/Odyphus/exam-killer-courses/blob/main/LICENSE) 发布。
